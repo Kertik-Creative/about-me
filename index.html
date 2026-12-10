@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="About me: projects in web, hardware, game servers and mods.">
+<title>About Me</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+html { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; }
+[hidden] { display: none !important; }
+/* Layout: one column; projects as a ruled list with a mono kind-label in the left rail. */
+:root {
+  --bg: #0b0d12;
+  --ink: #e7eaf0;
+  --muted: #8d95a6;
+  --line: #242938;
+  --accent: #fcee0a;
+  --accent-ink: #0b0d12;
+  --cyan: #2fe0d4;
+  --display: "Chakra Petch", "Arial Narrow", sans-serif;
+  --body: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1rem/1.65 var(--body);
+  padding-block: 0 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 46rem; margin: 0 auto; display: flex; flex-direction: column; gap: 4rem; }
+header { padding-top: 3.5rem; display: flex; flex-direction: column; gap: 1.25rem; }
+.tag { font: 500 .78rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--cyan); }
+h1 { font: 700 clamp(2.6rem, 9vw, 4.6rem)/.98 var(--display); letter-spacing: -.01em; margin: 0; text-wrap: balance; }
+h1 .hl { background: var(--accent); color: var(--accent-ink); padding: 0 .15em; }
+.lede { font-size: 1.15rem; color: var(--muted); max-width: 36rem; margin: 0; }
+.ph { border-bottom: 1px dashed var(--accent); }
+h2 { font: 600 .8rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.25rem; display: flex; align-items: center; gap: .75rem; }
+h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+p { margin: 0 0 1rem; max-width: 40rem; }
+.projects { list-style: none; margin: 0; padding: 0; }
+.projects li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: .5rem 1.5rem; padding: 1.4rem 0; border-top: 1px solid var(--line); }
+.projects li:last-child { border-bottom: 1px solid var(--line); }
+.projects .kind { font: 500 .75rem/1.6 var(--mono); color: var(--cyan); text-transform: uppercase; letter-spacing: .08em; }
+.projects h3 { font: 600 1.35rem/1.2 var(--display); margin: 0 0 .4rem; }
+.projects p { margin: 0; color: var(--muted); }
+.traits { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.25rem 2rem; margin: 0; padding: 0; list-style: none; }
+.traits b { display: block; font: 600 1.05rem/1.3 var(--display); color: var(--accent); margin-bottom: .2rem; }
+.traits span { color: var(--muted); font-size: .95rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0 0 1.25rem; list-style: none; }
+.chips li { font: 400 .85rem/1 var(--mono); padding: .55rem .8rem; border: 1px solid var(--line); color: var(--ink); }
+.sub { font: 500 .75rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 .7rem; }
+.contact dl { margin: 0; display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: .6rem 1rem; font-family: var(--mono); font-size: .92rem; }
+.contact dt { color: var(--muted); }
+.contact dd { margin: 0; overflow-wrap: anywhere; }
+footer { font: 400 .75rem/1.4 var(--mono); color: var(--muted); }
+@media (max-width: 34rem) {
+  .projects li { grid-template-columns: 1fr; }
+  .contact dl { grid-template-columns: 1fr; gap: .1rem; }
+  .contact dd { margin-bottom: .8rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  header > * { animation: rise .6s ease both; }
+  header > *:nth-child(2) { animation-delay: .08s; }
+  header > *:nth-child(3) { animation-delay: .16s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="tag">// about me / Slovakia</div>
+    <h1>Hi, I'm <span class="hl ph">[Your Name]</span></h1>
+    <p class="lede">I build my own hardware, servers, mods and web apps, and I'd rather get something working than read about it. Slovak and English both work for me.</p>
+  </header>
+
+  <section>
+    <h2>Who I am</h2>
+    <p>I like getting good performance out of affordable hardware, running my own infrastructure and trying odd combinations of software and parts to see what happens. Most of my projects start small and grow once the first version works.</p>
+    <p>Outside of projects I game a lot (Minecraft, Cyberpunk 2077, Helldivers 2, Titanfall 2), and I make graphics, memes and Discord avatars. <span class="ph">[Add a line about what you do and what you're learning.]</span></p>
+  </section>
+
+  <section>
+    <h2>What I'm building</h2>
+    <ul class="projects">
+      <li>
+        <span class="kind">Web app</span>
+        <div>
+          <h3>Juru.sk</h3>
+          <p>A social and school platform for students. It has a dashboard with integrations, timetables and assignments, Juru Mail, and a map of schools, students and events. Built with React, MongoDB and Docker.</p>
+        </div>
+      </li>
+      <li>
+        <span class="kind">Hardware</span>
+        <div>
+          <h3>WaterfallVR</h3>
+          <p>Custom full-body trackers for VR, compatible with SlimeVR. They run on an ESP32-S3 with PCBs I design myself in KiCad, and I plan to sell them in several tracker packages.</p>
+        </div>
+      </li>
+      <li>
+        <span class="kind">Game server</span>
+        <div>
+          <h3>DenroW MC</h3>
+          <p>A Minecraft server, formerly PartakMC. It runs on Pterodactyl with Paper and NeoForge, uses Towny with custom gameplay, publishes a BlueMap and is managed through Discord.</p>
+        </div>
+      </li>
+      <li>
+        <span class="kind">ComputerCraft</span>
+        <div>
+          <h3>Netrunner Hacking Net</h3>
+          <p>A Cyberpunk 2077-style hacking net inside ComputerCraft: Tweaked. Rednet nodes form the network, a pocket-computer deck runs breach protocol and quickhacks, and Blackwall-style abilities guard the dangerous parts. Locked in-world computers launch the minigame and pay out cyberware or intel.</p>
+        </div>
+      </li>
+      <li>
+        <span class="kind">Python / Security</span>
+        <div>
+          <h3>ICE</h3>
+          <p>Intrusion Countermeasures Electronics, a sandbox that detonates suspicious samples in a pre-loaded Windows VM and records how they behave. When a sample tries to freeze the screen or the inputs, a "Blocked by ICE" popup appears first. It runs with a Windows host and natively on Linux.</p>
+        </div>
+      </li>
+      <li>
+        <span class="kind">NeoForge 1.21.1</span>
+        <div>
+          <h3>Soldiers for Hire</h3>
+          <p>An addon for the Superb Warfare mod that adds mercenary NPCs. Planned features include patrol paths, squads with roles, Teams integration against friendly fire, paratrooper arrivals and a synced in-game command map.</p>
+        </div>
+      </li>
+      <li>
+        <span class="kind">Side projects</span>
+        <div>
+          <h3>Local AI and a scooter dashboard</h3>
+          <p>A self-hosted AI setup with Ollama and SillyTavern, so I don't pay for API calls. Also a Raspberry Pi dashboard for my Xiaomi Electric Scooter 5 with GPS tracking and ride statistics, and maybe a live community scooter map later.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How I work</h2>
+    <ul class="traits">
+      <li><b>DIY first</b><span>I'd rather build the hardware than buy a finished product.</span></li>
+      <li><b>Self-hosted</b><span>I like owning my servers, services and data.</span></li>
+      <li><b>Compare before buying</b><span>Performance, price and upgrade path all get checked.</span></li>
+      <li><b>Think long-term</b><span>Small start, with a plan for how it grows.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Tools and interests</h2>
+    <p class="sub">Build with</p>
+    <ul class="chips">
+      <li>React</li><li>MongoDB</li><li>Docker</li><li>Python</li><li>Lua</li><li>Java / NeoForge</li><li>KiCad</li><li>ESP32</li>
+    </ul>
+    <p class="sub">Into</p>
+    <ul class="chips">
+      <li>Linux / Debian</li><li>Networking and firewalls</li><li>Home servers</li><li>NVIDIA GPUs</li><li>VR hardware</li><li>Hackintosh</li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <h2>Find me</h2>
+    <dl>
+      <dt>email</dt><dd class="ph">[you@example.com]</dd>
+      <dt>github</dt><dd class="ph">[github.com/yourname]</dd>
+      <dt>discord</dt><dd class="ph">[your handle]</dd>
+    </dl>
+  </section>
+
+  <footer>Dashed underlines mark placeholders to replace with your own details.</footer>
+</div>
+</body>
+</html>
